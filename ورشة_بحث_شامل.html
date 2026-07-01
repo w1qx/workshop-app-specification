@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ورشة_بحث_شامل</title>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@400;700&display=swap');
+
+    :root {
+      --primary: #3498db;
+      --success: #2ecc71;
+      --warning: #f39c12;
+      --danger: #e74c3c;
+      --purple: #9b59b6;
+      --dark: #1a1a2e;
+      --gray: #6c757d;
+      --light: #f8f9fa;
+      --border: #e0e0e0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+      font-size: 13px;
+      line-height: 1.8;
+      color: #2c3e50;
+      background: #fff;
+      padding: 40px 50px;
+      max-width: 1100px;
+      margin: 0 auto;
+      direction: rtl;
+    }
+
+    h1 {
+      font-family: 'Noto Kufi Arabic', sans-serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--dark);
+      margin: 40px 0 16px;
+      padding-bottom: 10px;
+      border-bottom: 3px solid var(--primary);
+    }
+
+    h2 {
+      font-family: 'Noto Kufi Arabic', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--primary);
+      margin: 32px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #34495e;
+      margin: 24px 0 10px;
+    }
+
+    h4 { font-size: 14px; font-weight: 600; margin: 16px 0 8px; }
+
+    p { margin: 8px 0; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 12px;
+    }
+
+    thead { background: var(--dark); color: #fff; }
+    th { padding: 10px 12px; text-align: right; font-weight: 600; }
+    td { padding: 8px 12px; border-bottom: 1px solid var(--border); }
+    tr:nth-child(even) { background: #f7f9fc; }
+    tr:hover { background: #edf2f7; }
+
+    code {
+      background: #f1f3f5;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-family: 'SF Mono', 'Fira Code', monospace;
+      direction: ltr;
+      display: inline-block;
+    }
+
+    pre {
+      background: #1a1a2e;
+      color: #e0e0e0;
+      padding: 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+      margin: 12px 0;
+      direction: ltr;
+      text-align: left;
+    }
+
+    pre code {
+      background: none;
+      color: inherit;
+      padding: 0;
+      font-size: 12px;
+    }
+
+    .mermaid {
+      text-align: center;
+      margin: 20px 0;
+      padding: 16px;
+      background: #fafbfc;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      direction: ltr;
+    }
+
+    .alert {
+      margin: 16px 0;
+      page-break-inside: avoid;
+    }
+
+    .alert strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 13px;
+    }
+
+    blockquote {
+      border-right: 4px solid var(--primary);
+      padding: 8px 16px;
+      margin: 12px 0;
+      background: #f0f7ff;
+      border-radius: 0 8px 8px 0;
+      font-style: italic;
+    }
+
+    hr {
+      border: none;
+      border-top: 2px solid var(--border);
+      margin: 30px 0;
+    }
+
+    ul { padding-right: 24px; margin: 8px 0; }
+    li { margin: 4px 0; }
+
+    a { color: var(--primary); text-decoration: none; }
+
+    .math-block {
+      text-align: center;
+      margin: 16px 0;
+      direction: ltr;
+    }
+
+    .math-inline { direction: ltr; display: inline-block; }
+
+    /* Print styles */
+    @media print {
+      body { padding: 20px; font-size: 11px; }
+      h1 { font-size: 22px; margin-top: 20px; }
+      h2 { font-size: 17px; }
+      h3 { font-size: 14px; }
+      .mermaid { page-break-inside: avoid; }
+      table { page-break-inside: avoid; font-size: 10px; }
+      .alert { page-break-inside: avoid; }
+      hr { margin: 16px 0; }
+      @page { margin: 1.5cm; size: A4; }
+    }
+  </style>
+</head>
+<body>
+
+<h1>🔧 تطبيق ورشة — بحث شامل ودراسة جدوى</h1>
+<h3>تقرير بحث السوق والمنافسين والجدوى المالية</h3>
+<blockquote><strong>تاريخ التحديث:</strong> يوليو 2026</blockquote>
+<blockquote><strong>الفكرة:</strong> تطبيق لحجز مواعيد ورش صيانة السيارات والسمكرة ومحلات قطع الغيار في السعودية</blockquote>
+<blockquote><strong>السوق المستهدف:</strong> المناطق الصناعية في المدن السعودية</blockquote>
+
+<hr/>
+
+<h1>📋 الملخص التنفيذي</h1>
+
+<div class="alert alert-important" style="border-right: 4px solid #8250df; padding: 12px 16px; margin: 16px 0; background: #8250df11; border-radius: 8px;">
+<p>      <strong>❗ IMPORTANT</strong><br/><strong>الفرصة:</strong> سوق ما بعد البيع للسيارات بالسعودية يبلغ <strong>$6.4-6.7 مليار</strong> (2024) بنمو <strong>5.2-6.5% سنوياً</strong>، مع <strong>15.8 مليون+ مركبة مسجلة</strong> و<strong>10,000+ ورشة</strong> — لكن <strong>لا يوجد تطبيق مسيطر</strong> على حجز الصيانة المجدولة. Morni يسيطر على الطوارئ فقط.</p>
+<p>    </div></p>
+
+<table><thead><tr><th>المؤشر</th><th>القيمة</th></tr></thead><tbody><tr><td>حجم السوق (2024)</td><td>$6.4-6.7 مليار (ما بعد البيع)</td></tr>
+<tr><td>النمو المتوقع (2030)</td><td>$9.5-9.6 مليار</td></tr>
+<tr><td>CAGR</td><td>5.2%-6.5%</td></tr>
+<tr><td>المركبات المسجلة</td><td>15.8 مليون+ (نمو 6.9% سنوياً)</td></tr>
+<tr><td>عدد الورش</td><td>5,037+ مسجلة / 10,000+ فعلية</td></tr>
+<tr><td>الورش بدون نظام رقمي</td><td>~75%</td></tr>
+<tr><td>نقص الفنيين المؤهلين</td><td>~15,000 فني</td></tr>
+<tr><td>انتشار الهواتف الذكية</td><td>92%</td></tr>
+<tr><td>انتشار الإنترنت</td><td>99%</td></tr></tbody></table>
+
+<hr/>
+
+<h1>📊 حجم السوق والأرقام</h1>
+
+<h2>السوق السعودي لما بعد البيع</h2>
+
+<table><thead><tr><th>السنة</th><th>الحجم (USD)</th><th>الملاحظات</th></tr></thead><tbody><tr><td>2024</td><td>$6.4-6.7B</td><td>قطع غيار + صيانة + إصلاح</td></tr>
+<tr><td>2025</td><td>~$7.0B</td><td>نمو مستمر</td></tr>
+<tr><td>2030</td><td>$9.5-9.6B</td><td>هدف متوقع</td></tr></tbody></table>
+
+<strong>أسواق فرعية مهمة:</strong>
+<ul><li>سوق <strong>إصلاح الحوادث</strong> (سمكرة + دهان): <strong><span class="math-inline">$1.2B</strong> → متوقع <strong>$</span>1.63B بحلول 2033</strong> (CAGR 4.9%)</li>
+<li>سوق <strong>قطع الغيار</strong>: <strong><span class="math-inline">$6.51B</strong> (2024) → <strong>$</span>10.24B بحلول 2030</strong></li>
+<li><strong>75%</strong> من التوزيع لا يزال أوفلاين</li>
+<p></ul></p>
+<h2>محركات النمو الرئيسية</h2>
+
+<table><thead><tr><th>المحرك</th><th>التفاصيل</th></tr></thead><tbody><tr><td>🚗 أسطول متنامي</td><td>15.8M+ مركبة، نمو 6.9% سنوياً، مليون+ تسجيل جديد في 2024</td></tr>
+<tr><td>🕰️ أسطول يتقادم</td><td>متوسط عمر المركبة ارتفع من 5.2 → 7.8 سنة = صيانة أكثر</td></tr>
+<tr><td>🌡️ مناخ قاسي</td><td>50°C+ صيفاً → تآكل سريع للبطاريات والمكيفات والزيوت</td></tr>
+<tr><td>👩 قيادة المرأة</td><td>منذ يونيو 2018 → ملايين السائقين الجدد</td></tr>
+<tr><td>🏗️ رؤية 2030</td><td>مشاريع ضخمة (نيوم، طرق) + صناعة سيارات محلية (Ceer, Lucid)</td></tr>
+<tr><td>⚡ السيارات الكهربائية</td><td>30% من مركبات الرياض كهربائية بحلول 2030 → خدمات جديدة</td></tr></tbody></table>
+
+<h2>هيكل الصناعة</h2>
+
+<h3>أنواع الورش في السعودية</h3>
+<table><thead><tr><th>النوع</th><th>التخصص</th><th>الانتشار</th></tr></thead><tbody><tr><td>⚙️ ميكانيكا</td><td>محرك، ناقل حركة، فرامل، تعليق</td><td>الأكثر</td></tr>
+<tr><td>⚡ كهرباء</td><td>أسلاك، حساسات، كمبيوتر السيارة</td><td>عالي</td></tr>
+<tr><td>🔨 سمكرة</td><td>إصلاح هيكل، طرق بارد</td><td>عالي</td></tr>
+<tr><td>🎨 دهان</td><td>دهان كامل/جزئي، فرن</td><td>عالي</td></tr>
+<tr><td>🛞 إطارات</td><td>بيع، ترصيص، موازنة</td><td>عالي</td></tr>
+<tr><td>🛢️ تغيير زيت</td><td>مراكز سريعة</td><td>منتشر جداً</td></tr>
+<tr><td>❄️ مكيفات</td><td>إصلاح وشحن فريون</td><td>مهم بسبب الحرارة</td></tr>
+<tr><td>✨ تجميل سيارات</td><td>بوليش، نانو سيراميك، PPF</td><td>متنامي</td></tr></tbody></table>
+
+<h3>المناطق الصناعية الرئيسية</h3>
+<table><thead><tr><th>المدينة</th><th>المنطقة الصناعية</th><th>التخصص</th></tr></thead><tbody><tr><td>الرياض</td><td>الصناعية القديمة (أم الحمام)</td><td>الأقدم والأشهر — ميكانيكا + سمكرة + قطع غيار</td></tr>
+<tr><td>الرياض</td><td>صناعية الخليج</td><td>خدمات شاملة — ميكانيكا + كهرباء + تجميل</td></tr>
+<tr><td>الرياض</td><td>صناعية الشمال</td><td>ورش متخصصة + تشخيص متقدم</td></tr>
+<tr><td>المنطقة الشرقية</td><td>متعددة</td><td>أعلى كثافة ورش</td></tr>
+<tr><td>جدة</td><td>متعددة</td><td>ثاني أكبر تركيز</td></tr></tbody></table>
+
+<div class="alert alert-note" style="border-right: 4px solid #0969da; padding: 12px 16px; margin: 16px 0; background: #0969da11; border-radius: 8px;">
+<p>      <strong>ℹ️ NOTE</strong><br/><strong>96.6%</strong> من الورش فردية صغيرة (3-8 عمال)، و<strong>3-4% فقط</strong> وكالات معتمدة.</p>
+<p>    </div></p>
+
+<hr/>
+
+<h1>🏁 تحليل المنافسين</h1>
+
+<h2>المنافسون المباشرون في السعودية</h2>
+
+<table><thead><tr><th>المنافس</th><th>التأسيس</th><th>التخصص</th><th>التمويل</th><th>المستخدمين</th><th>نموذج الربح</th></tr></thead><tbody><tr><td><strong>Morni (مورني)</strong></td><td>2015</td><td>مساعدة طريق + حوادث + مزادات</td><td>$16M+</td><td>1.2M+</td><td>اشتراك SAR 200/سنة + خدمات + B2B</td></tr>
+<tr><td><strong>MisMar (مسمار)</strong></td><td>2020</td><td>حوادث + صيانة + غسيل</td><td>—</td><td>—</td><td>SAR 249 حوادث + SAR 58 صيانة + تقسيط</td></tr>
+<tr><td><strong>iFix KSA</strong></td><td>—</td><td>صيانة متنقلة (زيت، بطارية)</td><td>—</td><td>—</td><td>دفع حسب الخدمة</td></tr>
+<tr><td><strong>SayaraTech</strong></td><td>—</td><td>صيانة + ميكانيكا + سمكرة</td><td>—</td><td>—</td><td>خدمات + عقود أساطيل</td></tr>
+<tr><td><strong>Check Garage</strong></td><td>—</td><td>بحث ورش + حجز + تتبع</td><td>—</td><td>—</td><td>ماركتبليس (عمولة)</td></tr>
+<tr><td><strong>Autohub KSA</strong></td><td>—</td><td>مساعدة طريق + حوادث</td><td>—</td><td>—</td><td>باقات خدمات</td></tr></tbody></table>
+
+<h3>تحليل تفصيلي لكل منافس</h3>
+
+<h4>1. Morni (مورني) — اللاعب المهيمن 🟢</h4>
+<table><thead><tr><th>الجانب</th><th>التفاصيل</th></tr></thead><tbody><tr><td>✅ نقاط القوة</td><td>أكبر منصة سعودية، super-app، VC-backed، يستعد لـ IPO، B2B قوي</td></tr>
+<tr><td>❌ نقاط الضعف</td><td><strong>يركز على الطوارئ</strong> — لا يسيطر على الصيانة المجدولة والحجز</td></tr>
+<tr><td>🎯 فرصتنا</td><td>المساحة الفارغة: <strong>حجز الصيانة المجدولة + إدارة الورش</strong></td></tr></tbody></table>
+
+<h4>2. MisMar (مسمار) — منافس قوي 🟡</h4>
+<table><thead><tr><th>الجانب</th><th>التفاصيل</th></tr></thead><tbody><tr><td>✅ نقاط القوة</td><td>خدمات شاملة، ضمان ذهبي (1 شهر-5 سنوات)، تقسيط Tabby/Tamara</td></tr>
+<tr><td>❌ نقاط الضعف</td><td>أسعار أولية مرتفعة، علامة تجارية أحدث</td></tr>
+<tr><td>🎯 فرصتنا</td><td><strong>شفافية أكبر في الأسعار + تقييم الفنيين الفردي</strong></td></tr></tbody></table>
+
+<h4>3. Check Garage — أقرب منافس مباشر 🔴</h4>
+<table><thead><tr><th>الجانب</th><th>التفاصيل</th></tr></thead><tbody><tr><td>✅ نقاط القوة</td><td>بحث ورش + حجز + تتبع + موافقة من التطبيق</td></tr>
+<tr><td>❌ نقاط الضعف</td><td>يعتمد على جودة شبكة الورش الشريكة</td></tr>
+<tr><td>🎯 فرصتنا</td><td><strong>طابور ذكي + بروفايل فني + تقييم مربوط بالفني</strong></td></tr></tbody></table>
+
+<h2>منافسون إقليميون (الإمارات — ما دخلوا السعودية)</h2>
+
+<table><thead><tr><th>المنافس</th><th>السوق</th><th>الملاحظة</th></tr></thead><tbody><tr><td>Carcility</td><td>الإمارات فقط</td><td>مجمّع ورش، مقارنة أسعار — <strong>غير ممول</strong></td></tr>
+<tr><td>MySyara</td><td>الإمارات فقط</td><td>صيانة عند الباب — لديه طموح توسع</td></tr>
+<tr><td>Service My Car</td><td>الإمارات</td><td>حجز + توصيل + شفافية</td></tr></tbody></table>
+
+<div class="alert alert-warning" style="border-right: 4px solid #9a6700; padding: 12px 16px; margin: 16px 0; background: #9a670011; border-radius: 8px;">
+<p>      <strong>⚠️ WARNING</strong><br/><strong>كل تطبيقات الإمارات ما دخلت السعودية بعد — فجوة واضحة!</strong></p>
+<p>    </div></p>
+
+<h2>منصات قطع الغيار السعودية</h2>
+
+<table><thead><tr><th>المنصة</th><th>التخصص</th><th>الميزة الرئيسية</th></tr></thead><tbody><tr><td><strong>Speero (سبيرو)</strong></td><td>OEM + aftermarket + مستعمل</td><td>بحث بـ VIN، خدمة "سعّرلي"، أكبر سوق سعودي</td></tr>
+<tr><td><strong>Atlobha (اطلبها)</strong></td><td>قطع وكالات</td><td>تسعير في 50 دقيقة، تقسيط 12 شهر</td></tr>
+<tr><td><strong>Qitea (قطعة)</strong></td><td>B2B ورش ↔ محلات</td><td>ربط مباشر بين الورش ومحلات القطع</td></tr>
+<tr><td><strong>Sawaamel (صواميل)</strong></td><td>جديد + مستعمل</td><td>تحقق من الموردين، تشفير المحادثات</td></tr></tbody></table>
+
+<h2>أنظمة إدارة الورش (B2B SaaS)</h2>
+
+<table><thead><tr><th>النظام</th><th>الميزة الرئيسية</th><th>سعودي؟</th></tr></thead><tbody><tr><td><strong>Karage</strong></td><td>POS + CRM + مخزون + فوترة ZATCA</td><td>✅</td></tr>
+<tr><td><strong>Cubtar</strong></td><td>تقارير فحص + تأمين</td><td>✅</td></tr>
+<tr><td><strong>autoGMS</strong></td><td>Vision 2030 + VAT + سعودة</td><td>✅</td></tr>
+<tr><td><strong>GarageBox</strong></td><td>AI + قطع غيار + واتساب</td><td>✅ GCC</td></tr></tbody></table>
+
+<hr/>
+
+<h1>🔍 تحليل SWOT</h1>
+
+<table><thead><tr><th>إيجابي</th><th>سلبي</th></tr></thead><tbody><tr><td><strong>داخلي</strong></td><td><strong>نقاط القوة:</strong> عربي أولاً، طابور ذكي فريد، تقييم فردي للفنيين، شفافية الأسعار، تقرير فحص رقمي</td><td><strong>نقاط الضعف:</strong> لاعب جديد بدون شبكة، يحتاج تمويل للتوسع، منافسة من Morni في الوعي</td></tr>
+<tr><td><strong>خارجي</strong></td><td><strong>الفرص:</strong> 75% ورش بدون نظام رقمي، لا مسيطر على الحجز المجدول، قطع غيار + خدمة = لا أحد يجمعهم، سيارات كهربائية</td><td><strong>التهديدات:</strong> Morni يتوسع، Check Garage منافس مباشر، مقاومة الورش التقليدية</td></tr></tbody></table>
+
+<hr/>
+
+<h1>🎯 الميزة التنافسية</h1>
+
+<table><thead><tr><th>الميزة</th><th>ورشة (نحن)</th><th>Morni</th><th>MisMar</th><th>Check Garage</th></tr></thead><tbody><tr><td>حجز صيانة مجدولة</td><td>✅</td><td>❌ طوارئ فقط</td><td>⚠️ جزئي</td><td>✅</td></tr>
+<tr><td>طابور ذكي بالدقائق</td><td>✅</td><td>❌</td><td>❌</td><td>❌</td></tr>
+<tr><td>بروفايل فني + تقييم فردي</td><td>✅</td><td>❌</td><td>❌</td><td>❌</td></tr>
+<tr><td>تقرير فحص رقمي (قبل/بعد)</td><td>✅</td><td>❌</td><td>⚠️</td><td>❌</td></tr>
+<tr><td>تقدير تكلفة مبدئي</td><td>✅</td><td>❌</td><td>✅</td><td>⚠️</td></tr>
+<tr><td>إدارة سيارات العميل</td><td>✅</td><td>❌</td><td>❌</td><td>❌</td></tr>
+<tr><td>تكامل قطع غيار (لاحقاً)</td><td>🔮</td><td>❌</td><td>❌</td><td>❌</td></tr>
+<tr><td>ZATCA فوترة إلكترونية</td><td>✅</td><td>❌</td><td>❌</td><td>❌</td></tr>
+<tr><td>عربي أولاً (Arabic-first)</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr></tbody></table>
+
+<div class="alert alert-tip" style="border-right: 4px solid #1a7f37; padding: 12px 16px; margin: 16px 0; background: #1a7f3711; border-radius: 8px;">
+<p>      <strong>💡 TIP</strong><br/><strong>الميزة الفريدة الأساسية:</strong> نحن الوحيدين اللي نجمع بين <strong>حجز مجدول + طابور ذكي + تقييم فردي للفني + تقرير فحص رقمي + شفافية الأسعار</strong> في تطبيق واحد.</p>
+<p>    </div></p>
+
+<hr/>
+
+<h1>💰 نموذج الربح</h1>
+
+<div class="alert alert-important" style="border-right: 4px solid #8250df; padding: 12px 16px; margin: 16px 0; background: #8250df11; border-radius: 8px;">
+<p>      <strong>❗ IMPORTANT</strong><br/><strong>التوصية:</strong> نموذج هجين (Hybrid) — يقلل حاجز الدخول للورش ويبني الشبكة بسرعة</p>
+<p>    </div></p>
+
+<table><thead><tr><th>الطبقة</th><th>السعر</th><th>ما يشمل</th><th>الهدف</th></tr></thead><tbody><tr><td><strong>مجاني</strong></td><td>SAR 0</td><td>حجز أساسي (50/شهر) + فني واحد + بروفايل بسيط</td><td>بناء الشبكة</td></tr>
+<tr><td><strong>أساسي</strong></td><td>SAR 199/شهر</td><td>حجز لا محدود + فنيين لا محدود + طابور ذكي + تقييمات</td><td>الورش الصغيرة</td></tr>
+<tr><td><strong>بريميوم</strong></td><td>SAR 499/شهر</td><td>+ محاسبة ZATCA + تحليلات + تسويق + أولوية ظهور</td><td>الورش المتوسطة</td></tr>
+<tr><td><strong>Enterprise</strong></td><td>مخصص</td><td>+ تعدد فروع + API + دعم مخصص</td><td>السلاسل</td></tr></tbody></table>
+
+<strong>مصادر دخل إضافية:</strong>
+<ul><li>عمولة <strong>15-20%</strong> على أول طلب من عملاء جدد (Marketplace)</li>
+<li>رسوم معاملات <strong>2-2.5%</strong> على الدفع الإلكتروني</li>
+<li>إعلانات ظهور مميز <strong>SAR 300-700/شهر</strong></li>
+<li>عمولة على قطع غيار (لاحقاً) <strong>5-10%</strong></li>
+<p></ul></p>
+<hr/>
+
+<h1>📈 الجدوى المالية</h1>
+
+<h2>تقديرات الإيرادات (أول 3 سنوات)</h2>
+
+<table><thead><tr><th>المؤشر</th><th>السنة 1</th><th>السنة 2</th><th>السنة 3</th></tr></thead><tbody><tr><td>عدد الورش</td><td>200</td><td>800</td><td>2,000</td></tr>
+<tr><td>% ورش مدفوعة</td><td>30%</td><td>45%</td><td>55%</td></tr>
+<tr><td>متوسط إيراد/ورشة/شهر</td><td>SAR 250</td><td>SAR 350</td><td>SAR 400</td></tr>
+<tr><td>إيراد اشتراكات سنوي</td><td>SAR 1.8M</td><td>SAR 15.1M</td><td>SAR 52.8M</td></tr>
+<tr><td>إيراد عمولات</td><td>SAR 360K</td><td>SAR 2.4M</td><td>SAR 8M</td></tr>
+<tr><td><strong>إجمالي الإيراد</strong></td><td><strong>SAR 2.2M</strong></td><td><strong>SAR 17.5M</strong></td><td><strong>SAR 60.8M</strong></td></tr></tbody></table>
+
+<h2>تكلفة التطوير</h2>
+
+<table><thead><tr><th>السيناريو</th><th>التكلفة</th><th>الوقت</th></tr></thead><tbody><tr><td>MVP بفريق محلي (4-5)</td><td>SAR 400-600K</td><td>4-6 أشهر</td></tr>
+<tr><td>MVP هجين (محلي + خارجي)</td><td>SAR 250-400K</td><td>3-5 أشهر</td></tr>
+<tr><td>المنتج الكامل</td><td>SAR 1-2M</td><td>12-18 شهر</td></tr></tbody></table>
+
+<hr/>
+
+<h1>⚠️ انتقادات وتحديات</h1>
+
+<table><thead><tr><th>#</th><th>الانتقاد</th><th>الرد</th></tr></thead><tbody><tr><td>1</td><td><strong>"Morni مسيطر"</strong></td><td>Morni يسيطر على الطوارئ — <strong>الصيانة المجدولة مفتوحة</strong></td></tr>
+<tr><td>2</td><td><strong>"الورش ما تبي تتغير"</strong></td><td>باقة مجانية + فريق ميداني + واتساب بوت = لا تغيير جذري</td></tr>
+<tr><td>3</td><td><strong>"فيه Check Garage"</strong></td><td>الطابور الذكي + تقييم الفني الفردي + تقرير الفحص = ميزات ما عندهم</td></tr>
+<tr><td>4</td><td><strong>"السوق مجزأ جداً"</strong></td><td>التجزؤ = فرصة — اللي يجمّع أولاً يفوز</td></tr>
+<tr><td>5</td><td><strong>"الورش كاش فقط"</strong></td><td>الدفع الإلكتروني إلزامي من 2020 — التطبيق يساعدهم بالامتثال</td></tr>
+<tr><td>6</td><td><strong>"التسعير متغير بالورش"</strong></td><td>ميزة التقدير المبدئي تبني الثقة + أرشيف أسعار يخلق شفافية</td></tr>
+<tr><td>7</td><td><strong>"قطع الغيار معقدة"</strong></td><td>نبدأ بالخدمات فقط → القطع تدخل لاحقاً كشراكة مع Speero/Qitea</td></tr>
+<tr><td>8</td><td><strong>"السيارات الكهربائية تغير كل شي"</strong></td><td>فرصة — لا أحد متخصص فيها بعد</td></tr></tbody></table>
+
+<hr/>
+
+<h1>➕ إضافات لازمة</h1>
+
+<table><thead><tr><th>#</th><th>الإضافة</th><th>الأولوية</th><th>السبب</th></tr></thead><tbody><tr><td>1</td><td><strong>إدارة سيارات العميل</strong> (ماركة/موديل/سنة/لوحة/VIN)</td><td>🔴 MVP</td><td>أساس التجربة — كل حجز مربوط بسيارة</td></tr>
+<tr><td>2</td><td><strong>تقدير تكلفة مبدئي</strong> قبل الحجز</td><td>🔴 MVP</td><td>حل أكبر مشكلة: "كم بيكلفني؟"</td></tr>
+<tr><td>3</td><td><strong>تقرير فحص رقمي</strong> (checklist قبل/بعد + صور)</td><td>🔴 MVP</td><td>شفافية = ثقة</td></tr>
+<tr><td>4</td><td><strong>صور قبل/بعد الإصلاح</strong></td><td>🔴 MVP</td><td>إثبات الجودة</td></tr>
+<tr><td>5</td><td><strong>تذكيرات صيانة دورية</strong> حسب الكيلومترات</td><td>🟡 Phase 2</td><td>يرجّع العميل</td></tr>
+<tr><td>6</td><td><strong>تكامل قطع غيار</strong> (Speero/Qitea API)</td><td>🟡 Phase 2</td><td>لا أحد يجمع خدمة + قطع</td></tr>
+<tr><td>7</td><td><strong>تكامل تأمين</strong> (ربط مع شركات التأمين)</td><td>🟡 Phase 2</td><td>سمكرة + حوادث = تأمين</td></tr>
+<tr><td>8</td><td><strong>فحص فهص (Fahas)</strong> ربط/تذكير</td><td>🟢 Phase 3</td><td>خدمة إضافية</td></tr>
+<tr><td>9</td><td><strong>صيانة سيارات كهربائية</strong></td><td>🟢 Phase 3</td><td>سوق ناشئ</td></tr>
+<tr><td>10</td><td><strong>خدمة متنقلة</strong> (الفني يجي لك)</td><td>🟢 Phase 3</td><td>مثل iFix لكن أوسع</td></tr></tbody></table>
+
+<hr/>
+
+<h1>🚀 خطة دخول السوق (Go-to-Market)</h1>
+
+<h2>المرحلة 1 — التأسيس (شهر 1-3)</h2>
+<table><thead><tr><th>المهمة</th><th>التفاصيل</th></tr></thead><tbody><tr><td>بناء MVP</td><td>تطبيق موبايل + لوحة تحكم ويب</td></tr>
+<tr><td>مدينة واحدة</td><td><strong>الرياض — الصناعية القديمة + صناعية الخليج</strong></td></tr>
+<tr><td>تسجيل 50 ورشة</td><td>فريق ميداني يزور الصناعية</td></tr>
+<tr><td>باقة مجانية</td><td>كل الورش تبدأ مجاني</td></tr></tbody></table>
+
+<h2>المرحلة 2 — الإطلاق (شهر 4-6)</h2>
+<table><thead><tr><th>المهمة</th><th>التفاصيل</th></tr></thead><tbody><tr><td>إطلاق تجريبي</td><td>50 ورشة + 500 عميل أوائل</td></tr>
+<tr><td>عروض إطلاق</td><td>أول حجز مجاني + كود خصم</td></tr>
+<tr><td>تسويق رقمي</td><td>تيك توك + سناب + يوتيوب (محتوى سيارات)</td></tr>
+<tr><td>تقرير 30 يوم</td><td>لكل ورشة: كم حجز + كم إيراد + كم عميل جديد</td></tr></tbody></table>
+
+<h2>المرحلة 3 — النمو (شهر 7-12)</h2>
+<table><thead><tr><th>المهمة</th><th>التفاصيل</th></tr></thead><tbody><tr><td>توسع بالرياض</td><td>كل المناطق الصناعية</td></tr>
+<tr><td>200+ ورشة</td><td>تحويل المجاني → مدفوع</td></tr>
+<tr><td>جدة والشرقية</td><td>بدء التوسع الجغرافي</td></tr>
+<tr><td>شراكات</td><td>شركات تأمين + Speero لقطع الغيار</td></tr></tbody></table>
+
+<h2>المرحلة 4 — التوسع (شهر 13-24)</h2>
+<table><thead><tr><th>المهمة</th><th>التفاصيل</th></tr></thead><tbody><tr><td>تغطية وطنية</td><td>كل المدن الرئيسية</td></tr>
+<tr><td>B2B أساطيل</td><td>شركات تأجير + شركات توصيل</td></tr>
+<tr><td>قطع غيار</td><td>تكامل مع منصات القطع</td></tr>
+<tr><td>جولة تمويل</td><td>Series A بناءً على المؤشرات</td></tr></tbody></table>
+
+<hr/>
+
+<h1>🔧 المتطلبات التقنية</h1>
+
+<table><thead><tr><th>التقنية</th><th>الخيار المقترح</th><th>الملاحظة</th></tr></thead><tbody><tr><td>الدفع</td><td>Moyasar / Tap</td><td>mada + Apple Pay + STC Pay</td></tr>
+<tr><td>التقسيط</td><td>Tamara / Tabby</td><td>للإصلاحات الكبيرة (سمكرة، محرك)</td></tr>
+<tr><td>الخرائط</td><td>Google Places API</td><td>سحب بيانات الورش + موقعها</td></tr>
+<tr><td>المحاسبة</td><td>Qoyod API أو نظام خاص</td><td>ZATCA Phase 2 متوافق</td></tr>
+<tr><td>الإشعارات</td><td>واتساب + Push</td><td>تأكيد + تذكير + تحديث حالة</td></tr>
+<tr><td>التطبيق</td><td>Flutter (iOS + Android) + PWA</td><td>منصة واحدة لـ 3 أجهزة</td></tr></tbody></table>
+
+<hr/>
+
+<h1>📋 المتطلبات القانونية</h1>
+
+<table><thead><tr><th>المتطلب</th><th>الحالة</th><th>الأولوية</th></tr></thead><tbody><tr><td>ZATCA الفوترة الإلكترونية</td><td>✅ لازم من اليوم الأول</td><td>🔴 حرج</td></tr>
+<tr><td>PDPL حماية البيانات</td><td>✅ إلزامي</td><td>🔴 حرج</td></tr>
+<tr><td>VAT 15%</td><td>✅ لازم بكل الفواتير</td><td>🔴 حرج</td></tr>
+<tr><td>سجل تجاري</td><td>✅ قبل الإطلاق</td><td>🔴 حرج</td></tr>
+<tr><td>السعودة (نطاقات)</td><td>⚠️ حسب حجم الفريق</td><td>🟡 مهم</td></tr>
+<tr><td>Zakat/CIT</td><td>✅ سنوياً</td><td>🟢 لاحقاً</td></tr></tbody></table>
+
+<hr/>
+
+<div class="alert alert-tip" style="border-right: 4px solid #1a7f37; padding: 12px 16px; margin: 16px 0; background: #1a7f3711; border-radius: 8px;">
+<p>      <strong>💡 TIP</strong><br/><strong>الخلاصة:</strong> السوق ضخم ($6.4B+)، مجزأ (10K+ ورشة)، وغير مرقمن (75% بدون نظام). لا يوجد لاعب مسيطر على حجز الصيانة المجدولة. <strong>الفرصة واضحة والتوقيت مثالي.</strong></p>
+<p>    </div></p>
+
+<hr/>
+
+<em>📅 آخر تحديث — يوليو 2026</em>
+
+
+<script>
+  mermaid.initialize({ 
+    startOnLoad: true, 
+    theme: 'default',
+    flowchart: { useMaxWidth: true, htmlLabels: true },
+    securityLevel: 'loose'
+  });
+</script>
+</body>
+</html>
